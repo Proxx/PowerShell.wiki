@@ -13,7 +13,7 @@
     
 
 `PARAMETERS`
-        -Connection <SQLiteConnection>
+        `-Connection <SQLiteConnection>`
         
         Required?                    true
         Position?                    1
@@ -39,14 +39,14 @@
     
     
     
-    `-------------------------- EXAMPLE 1 --------------------------`
+    -------------------------- EXAMPLE 1 --------------------------
     
-    `C:\PS>Compress-SQLite -Connection <System.Data.SQLite.SQLiteConnection>`
+    C:\PS>Compress-SQLite -Connection <System.Data.SQLite.SQLiteConnection>
     
     
-    `-------------------------- EXAMPLE 2 --------------------------`
-    
-    `C:\PS><System.Data.SQLite.SQLiteConnection> | Compress-SQLite`
+    -------------------------- EXAMPLE 2 --------------------------
+   
+    C:\PS><System.Data.SQLite.SQLiteConnection> | Compress-SQLite
     
     
 `RELATED LINKS`
