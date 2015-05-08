@@ -1,4 +1,5 @@
-###  NAME ****Connect-SQLite
+###  NAME 
+     Connect-SQLite
      
 ### SYNOPSIS
      Connect to SQLite Database file
