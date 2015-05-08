@@ -1,18 +1,18 @@
-> NAME
->     # Connect-SQLite
->     
-> SYNOPSIS
->     Connect to SQLite Database file
->     
-> SYNTAX
->     Connect-SQLite [[-Database] <Object>] [-Open] [<CommonParameters>]
->     
->     
-> DESCRIPTION
->     Create a System.Data.SQLite.SQLiteConnection Object to the SQLite Database
->     
+ NAME
+     # Connect-SQLite
+     
+ SYNOPSIS
+     Connect to SQLite Database file
+     
+ SYNTAX
+     Connect-SQLite [[-Database] <Object>] [-Open] [<CommonParameters>]
+     
+     
+ DESCRIPTION
+     Create a System.Data.SQLite.SQLiteConnection Object to the SQLite Database
+     
 
-> PARAMETERS
+ PARAMETERS
 
 >     -Database <Object>
 >         
