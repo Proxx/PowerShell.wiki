@@ -12,8 +12,8 @@
     `Compress the database file (VACUUM)`
     
 
-`PARAMETERS`
-   -Connection <SQLiteConnection>
+`PARAMETERS 
+        -Connection <SQLiteConnection>
         
         Required?                    true
         Position?                    1
