@@ -36,18 +36,18 @@
 >         OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 >         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
 >     
-> INPUTS
->     None. You cannot pipe objects to Connect-SQLite
->         
->     
->     
->     
-> OUTPUTS
->     <System.Data.SQLite.SQLiteConnection>
->         
->     
->     
->     
+### INPUTS
+     None. You cannot pipe objects to Connect-SQLite
+         
+     
+     
+     
+### OUTPUTS
+     <System.Data.SQLite.SQLiteConnection>
+         
+     
+     
+     
 >     -------------------------- EXAMPLE 1 --------------------------
 >     
 >     C:\PS>$conn = Connect-SQLite -Database <FilePath>
