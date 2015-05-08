@@ -1,52 +1,52 @@
-NAME
-    Compress-SQLite
+`NAME`
+    `Compress-SQLite`
     
-SYNOPSIS
-    Compress the database file.
+`SYNOPSIS`
+    `Compress the database file.`
     
-SYNTAX
-    Compress-SQLite [-Connection] <SQLiteConnection> [<CommonParameters>]
+`SYNTAX`
+    `Compress-SQLite [-Connection] <SQLiteConnection> [<CommonParameters>]`
     
     
-DESCRIPTION
-    Compress the database file (VACUUM)
+`DESCRIPTION`
+    `Compress the database file (VACUUM)`
     
 
-PARAMETERS
-    -Connection <SQLiteConnection>
+`PARAMETERS`
+    `-Connection <SQLiteConnection>`
         
-        Required?                    true
-        Position?                    1
-        Default value                
-        Accept pipeline input?       true (ByValue)
-        Accept wildcard characters?  false
+        `Required?                    true`
+        `Position?                    1`
+        `Default value                `
+        `Accept pipeline input?       true (ByValue)`
+        `Accept wildcard characters?  false`
         
-    <CommonParameters>
-        This cmdlet supports the common parameters: Verbose, Debug,
-        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-        OutBuffer, PipelineVariable, and OutVariable. For more information, see 
-        about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
+    `<CommonParameters>`
+        `This cmdlet supports the common parameters: Verbose, Debug,`
+        `ErrorAction, ErrorVariable, WarningAction, WarningVariable,`
+        `OutBuffer, PipelineVariable, and OutVariable. For more information, see `
+        `about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). `
     
-INPUTS
-    [System.Data.SQLite.SQLiteConnection] Variable
-        
-    
-    
-    
-OUTPUTS
-    Total size saved
+`INPUTS`
+    `[System.Data.SQLite.SQLiteConnection] Variable`
         
     
     
     
-    -------------------------- EXAMPLE 1 --------------------------
+`OUTPUTS`
+    `Total size saved`
+        
     
-    C:\PS>Compress-SQLite -Connection <System.Data.SQLite.SQLiteConnection>
     
     
-    -------------------------- EXAMPLE 2 --------------------------
+    `-------------------------- EXAMPLE 1 --------------------------`
     
-    C:\PS><System.Data.SQLite.SQLiteConnection> | Compress-SQLite
+    `C:\PS>Compress-SQLite -Connection <System.Data.SQLite.SQLiteConnection>`
+    
+    
+    `-------------------------- EXAMPLE 2 --------------------------`
+    
+    `C:\PS><System.Data.SQLite.SQLiteConnection> | Compress-SQLite`
     
     
 RELATED LINKS
