@@ -1,5 +1,5 @@
  NAME
-     # Connect-SQLite
+     #Connect-SQLite
      
  SYNOPSIS
      Connect to SQLite Database file
