@@ -155,5 +155,5 @@
      
          
 ### .RELATED LINKS        
->   http://www.proxx.nl/Wiki/New-SQLiteTable
+>   http://www.proxx.nl/Wiki/New-SQLiteTable       
          

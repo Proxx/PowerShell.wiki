@@ -130,5 +130,5 @@
      
          
 ### .RELATED LINKS        
->   http://www.proxx.nl/Wiki/Connect-SQLite
+>   http://www.proxx.nl/Wiki/Connect-SQLite       
          
