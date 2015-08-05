@@ -44,7 +44,7 @@
       
      
      Author:  Brian Wilhite 
-     Email:   bwilhite1@carolina.rr.com 
+     Email:   bwilhite1 at carolina.rr.com 
      Date:    08/29/2012 
      PSVer:   2.0/3.0 
      Updated: 05/30/2013 
