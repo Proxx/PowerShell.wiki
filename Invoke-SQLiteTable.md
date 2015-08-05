@@ -87,56 +87,68 @@
 
 ### .NOTES      
       
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
+     
+     Author: Proxx
+     Web:    www.Proxx.nl 
+     Date:    10-06-2015
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>]
-     
-     
-     Inserts or ignores records to database table.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [[-Update] <Column>]
-     
-     
-     Inserts or ignores records then updates row where -Update <Column> = Row.Value
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [-Replace]
-     
-     
-     Inserts records or replaces row.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 4 --------------------------
-     
-     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [-WhatIf]
-     
-     
-     Shows import query, runs the import but rollsback the changes so no changes are made to database. (debug)
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>]
+     
+     
+     
+     Inserts or ignores records to database table.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [[-Update] <Column>]
+     
+     
+     
+     Inserts or ignores records then updates row where -Update <Column> = Row.Value
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [-Replace]
+     
+     
+     
+     Inserts records or replaces row.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 4 --------------------------
+     
+     PS C:\>Invoke-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [-WhatIf]
+     
+     
+     
+     Shows import query, runs the import but rollsback the changes so no changes are made to database. (debug)
+     
+     
+     
+     
+     
+     
+     
      
      
          

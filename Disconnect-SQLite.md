@@ -42,46 +42,56 @@
 
 ### .NOTES      
       
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
+     
+     Author: Proxx
+     Web:    www.Proxx.nl 
+     Date:    10-06-2015
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Disconnect-SQLite <System.Data.SQLite.SQLiteConnection>
-     
-     
-     
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>Disconnect-SQLite -Connection <System.Data.SQLite.SQLiteConnection> -Dispose
-     
-     
-     Close the connection and disposes the object.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\><SQLiteConnection> | Disconnect-SQLite
-     
-     
-     
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Disconnect-SQLite <System.Data.SQLite.SQLiteConnection>
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>Disconnect-SQLite -Connection <System.Data.SQLite.SQLiteConnection> -Dispose
+     
+     
+     
+     Close the connection and disposes the object.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\><SQLiteConnection> | Disconnect-SQLite
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
      
      
          

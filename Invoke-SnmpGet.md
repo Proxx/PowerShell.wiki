@@ -88,38 +88,41 @@
 
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Invoke-SnmpGet -IpAddress 192.168.1.100 -OID  1.3.6.1.2.1.1.1.0 | ft -AutoSize
-     
-     
-     OID               Type        Value                                                                                  
-     ---               ----        -----                                                                                  
-     1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>"192.168.1.100", "192.168.1.104", "192.168.1.94"| Invoke-SnmpGet -OID  1.3.6.1.2.1.1.1.0 | ft -AutoSize
-     
-     
-     Node          OID               Type        Value                                                                      
-                 
-     ----          ---               ----        -----                                                                      
-                 
-     192.168.1.100 1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
-     192.168.1.104 1.3.6.1.2.1.1.1.0 OctetString SonicWALL NSA
-     192.168.1.94  1.3.6.1.2.1.1.1.0 OctetString Digi Connect
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Invoke-SnmpGet -IpAddress 192.168.1.100 -OID  1.3.6.1.2.1.1.1.0 | ft -AutoSize
+     
+     
+     
+     OID               Type        Value                                                                                  
+     ---               ----        -----                                                                                  
+     1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>"192.168.1.100", "192.168.1.104", "192.168.1.94"| Invoke-SnmpGet -OID  1.3.6.1.2.1.1.1.0 | ft -AutoSize
+     
+     
+     
+     Node          OID               Type        Value                                                                      
+                 
+     ----          ---               ----        -----                                                                      
+                 
+     192.168.1.100 1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
+     192.168.1.104 1.3.6.1.2.1.1.1.0 OctetString SonicWALL NSA
+     192.168.1.94  1.3.6.1.2.1.1.1.0 OctetString Digi Connect
+     
+     
+     
+     
+     
+     
+     
      
      
          

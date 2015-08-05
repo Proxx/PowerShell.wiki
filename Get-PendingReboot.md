@@ -42,73 +42,83 @@
 
 ### .NOTES      
       
-Author:  Brian Wilhite 
-    Email:   bwilhite1@carolina.rr.com 
-    Date:    08/29/2012 
-    PSVer:   2.0/3.0 
-    Updated: 05/30/2013 
-    UpdNote: Added CCMClient property - Used with SCCM 2012 Clients only 
-             Added ValueFromPipelineByPropertyName=$true to the ComputerName Parameter 
-             Removed $Data variable from the PSObject - it is not needed 
-             Bug with the way CCMClientSDK returned null value if it was false 
-             Removed unneeded variables 
-             Added PendFileRenVal - Contents of the PendingFileRenameOperations Reg Entry
+     
+     Author:  Brian Wilhite 
+     Email:   bwilhite1@carolina.rr.com 
+     Date:    08/29/2012 
+     PSVer:   2.0/3.0 
+     Updated: 05/30/2013 
+     UpdNote: Added CCMClient property - Used with SCCM 2012 Clients only 
+              Added ValueFromPipelineByPropertyName=$true to the ComputerName Parameter 
+              Removed $Data variable from the PSObject - it is not needed 
+              Bug with the way CCMClientSDK returned null value if it was false 
+              Removed unneeded variables 
+              Added PendFileRenVal - Contents of the PendingFileRenameOperations Reg Entry
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Get-PendingReboot -ComputerName (Get-Content C:\ServerList.txt) | Format-Table -AutoSize
-     
-     
-     Computer CBServicing WindowsUpdate CCMClientSDK PendFileRename PendFileRenVal RebootPending 
-     -------- ----------- ------------- ------------ -------------- -------------- ------------- 
-     DC01           False         False                       False                        False 
-     DC02           False         False                       False                        False 
-     FS01           False         False                       False                        False 
-     
-     This example will capture the contents of C:\ServerList.txt and query the pending reboot 
-     information from the systems contained in the file and display the output in a table. The 
-     null values are by design, since these systems do not have the SCCM 2012 client installed, 
-     nor was the PendingFileRenameOperations value populated.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>Get-PendingReboot
-     
-     
-     Computer       : WKS01 
-     CBServicing    : False 
-     WindowsUpdate  : True 
-     CCMClient      : False 
-     PendFileRename : False 
-     PendFileRenVal :  
-     RebootPending  : True 
-     
-     This example will query the local machine for pending reboot information.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\>$Servers = Get-Content C:\Servers.txt
-     
-     
-     PS C:\> Get-PendingReboot -Computer $Servers | Export-Csv C:\PendingRebootReport.csv -NoTypeInformation 
-     
-     This example will create a report that contains pending reboot information.
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Get-PendingReboot -ComputerName (Get-Content C:\ServerList.txt) | Format-Table -AutoSize
+     
+     
+     
+     Computer CBServicing WindowsUpdate CCMClientSDK PendFileRename PendFileRenVal RebootPending 
+     -------- ----------- ------------- ------------ -------------- -------------- ------------- 
+     DC01           False         False                       False                        False 
+     DC02           False         False                       False                        False 
+     FS01           False         False                       False                        False 
+     
+     This example will capture the contents of C:\ServerList.txt and query the pending reboot 
+     information from the systems contained in the file and display the output in a table. The 
+     null values are by design, since these systems do not have the SCCM 2012 client installed, 
+     nor was the PendingFileRenameOperations value populated.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>Get-PendingReboot
+     
+     
+     
+     Computer       : WKS01 
+     CBServicing    : False 
+     WindowsUpdate  : True 
+     CCMClient      : False 
+     PendFileRename : False 
+     PendFileRenVal :  
+     RebootPending  : True 
+     
+     This example will query the local machine for pending reboot information.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\>$Servers = Get-Content C:\Servers.txt
+     
+     
+     
+     PS C:\> Get-PendingReboot -Computer $Servers | Export-Csv C:\PendingRebootReport.csv -NoTypeInformation 
+     
+     This example will create a report that contains pending reboot information.
+     
+     
+     
+     
+     
+     
+     
      
      
          

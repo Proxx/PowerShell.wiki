@@ -62,46 +62,56 @@
 
 ### .NOTES      
       
-www.proxx.nl
+     
+     www.proxx.nl
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Get-ADStale -Users -Age 365
-     
-     
-     
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>Get-ADStale -Users -Age 365 | Out-GridView -PassThru | Disable-ADAccount -WhatIf
-     
-     
-     This wil get all stale user objects from active directory and display them in
-     a gridview when pressed ok in the gridview the accounts wil be disabled.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\>Get-ADStale -Computers -Age 365 | Out-GridView -PassThru | Remove-ADComputer -WhatIf
-     
-     
-     This wil get all stale computer objects from active directory and display them in
-     a gridview when pressed ok the computer object will be removed from active directory.
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Get-ADStale -Users -Age 365
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>Get-ADStale -Users -Age 365 | Out-GridView -PassThru | Disable-ADAccount -WhatIf
+     
+     
+     
+     This wil get all stale user objects from active directory and display them in
+     a gridview when pressed ok in the gridview the accounts wil be disabled.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\>Get-ADStale -Computers -Age 365 | Out-GridView -PassThru | Remove-ADComputer -WhatIf
+     
+     
+     
+     This wil get all stale computer objects from active directory and display them in
+     a gridview when pressed ok the computer object will be removed from active directory.
+     
+     
+     
+     
+     
+     
+     
      
      
          

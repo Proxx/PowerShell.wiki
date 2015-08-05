@@ -42,36 +42,44 @@
 
 ### .NOTES      
       
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
+     
+     Author: Proxx
+     Web:    www.Proxx.nl 
+     Date:    10-06-2015
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Read-SQLite [-Connection] <SQLiteConnection> [-Query] <String>
-     
-     
-     Runs the query on database and returns <DataTable> object
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>"SELECT * FROM sqlite_master WHERE type='table';" | Read-SQLite [-Connection] <SQLiteConnection>
-     
-     
-     Runs the query on database and returns <DataTable> object
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Read-SQLite [-Connection] <SQLiteConnection> [-Query] <String>
+     
+     
+     
+     Runs the query on database and returns <DataTable> object
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>"SELECT * FROM sqlite_master WHERE type='table';" | Read-SQLite [-Connection] <SQLiteConnection>
+     
+     
+     
+     Runs the query on database and returns <DataTable> object
+     
+     
+     
+     
+     
+     
+     
      
      
          

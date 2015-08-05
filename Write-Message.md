@@ -83,30 +83,33 @@
 
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Write-Message "Sample message" -ForegroundColor Green
-     
-     
-     [11-05-2015 04:52:47] : Sample message
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>"Sample message from pipe | Write-Message -ForegroundColor Red -NoNewLine
-     
-     
-     [11-05-2015 04:52:47] : Sample message from pipe
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Write-Message "Sample message" -ForegroundColor Green
+     
+     
+     
+     [11-05-2015 04:52:47] : Sample message
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>"Sample message from pipe | Write-Message -ForegroundColor Red -NoNewLine
+     
+     
+     
+     [11-05-2015 04:52:47] : Sample message from pipe
+     
+     
+     
+     
+     
+     
+     
      
      
          

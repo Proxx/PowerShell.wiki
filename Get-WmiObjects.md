@@ -185,34 +185,37 @@
 
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Get-WmiObjects -ComputerName "Server1", "server2", "server3" -Class Win32_ComputerSystem | ft -Autosize
-     
-     
-     Domain            Manufacturer Model                                Name    PrimaryOwnerName TotalPhysicalMemory
-     ------            ------------ -----                                ----    ---------------- -------------------
-     Domain.local    HP             ProLiant DL360e Gen8                Server1    Windows User     8419397632
-     Domain.local    NEC             Express5800/120Rh-1 [N8100-xxxxF]    Server2    Windows User     17177952256
-     Domain.local    HP             ProLiant DL360e Gen8                Server3    Windows User     8419397632
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>"computer1", "server2" | Get-WmiObjects -Class Win32_ComputerSystem
-     
-     
-     
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Get-WmiObjects -ComputerName "Server1", "server2", "server3" -Class Win32_ComputerSystem | ft -Autosize
+     
+     
+     
+     Domain            Manufacturer Model                                Name    PrimaryOwnerName TotalPhysicalMemory
+     ------            ------------ -----                                ----    ---------------- -------------------
+     Domain.local    HP             ProLiant DL360e Gen8                Server1    Windows User     8419397632
+     Domain.local    NEC             Express5800/120Rh-1 [N8100-xxxxF]    Server2    Windows User     17177952256
+     Domain.local    HP             ProLiant DL360e Gen8                Server3    Windows User     8419397632
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>"computer1", "server2" | Get-WmiObjects -Class Win32_ComputerSystem
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
      
      
          

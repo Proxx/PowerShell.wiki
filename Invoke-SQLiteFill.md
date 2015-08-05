@@ -61,36 +61,44 @@ WARNING: this will overwrite all Rows in table
 
 ### .NOTES      
       
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
+     
+     Author: Proxx
+     Web:    www.Proxx.nl 
+     Date:    10-06-2015
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Invoke-SQLiteFill -conn <SQLiteConnection> -InputObject <DataTable> -Name <String>
-     
-     
-     Fills Table in SQLite (WARNING: this will overwrite all Rows in table)
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>Invoke-SQLiteFill -conn <SQLiteConnection> -InputObject <DataTable> -Name <String> -WhatIf
-     
-     
-     Creates SQLite transaction inserts rows and then rollsback the transaction
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Invoke-SQLiteFill -conn <SQLiteConnection> -InputObject <DataTable> -Name <String>
+     
+     
+     
+     Fills Table in SQLite (WARNING: this will overwrite all Rows in table)
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>Invoke-SQLiteFill -conn <SQLiteConnection> -InputObject <DataTable> -Name <String> -WhatIf
+     
+     
+     
+     Creates SQLite transaction inserts rows and then rollsback the transaction
+     
+     
+     
+     
+     
+     
+     
      
      
          

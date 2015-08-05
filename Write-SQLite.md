@@ -51,48 +51,58 @@
 
 ### .NOTES      
       
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
+     
+     Author: Proxx
+     Web:    www.Proxx.nl 
+     Date:    10-06-2015
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Write-SQLite [-Connection] <SQLiteConnection> [-Query] <String>
-     
-     
-     Runs the query on database and return $true or $false
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>Write-SQLite [-Connection] <SQLiteConnection> [-Query] <String> -Whatif
-     
-     
-     Runs the query on database then rollsback the transaction.
-     WARNING: Whatif only works with "INSERT, UPDATE, and DELETE"!!!!!!
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\>"INSERT INTO TABLE_NAME (column1, column2, column3,...columnN) VALUES (value1, value2, value3,...valueN);" | Wri
-     te-SQLite [-Connection] <SQLiteConnection>
-     
-     
-     
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Write-SQLite [-Connection] <SQLiteConnection> [-Query] <String>
+     
+     
+     
+     Runs the query on database and return $true or $false
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>Write-SQLite [-Connection] <SQLiteConnection> [-Query] <String> -Whatif
+     
+     
+     
+     Runs the query on database then rollsback the transaction.
+     WARNING: Whatif only works with "INSERT, UPDATE, and DELETE"!!!!!!
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\>"INSERT INTO TABLE_NAME (column1, column2, column3,...columnN) VALUES (value1, value2, value3,...valueN);" | Wri
+     te-SQLite [-Connection] <SQLiteConnection>
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
      
      
          

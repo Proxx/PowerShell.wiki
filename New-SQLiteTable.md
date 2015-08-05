@@ -89,56 +89,68 @@
 
 ### .NOTES      
       
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
+     
+     Author: Proxx
+     Web:    www.Proxx.nl 
+     Date:    10-06-2015
+     
+     
+     
+     
       
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>New-SQLiteTable -conn <SQLiteConnection> -InputObject <Object> -Name <TableName>
-     
-     
-     Create Sqlite Table from InputObject with Name: <TableName>
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>New-SQLiteTable -conn <SQLiteConnection> -InputObject <Object> -Name <TableName> -Unique <Unique column>
-     
-     
-     Create Sqlite Table from InputObject with Name: <TableName> with Column <Unique column> as Unique.
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\>New-SQLiteTable -conn <SQLiteConnection> -InputObject <Object> -Name <TableName> -WhatIf
-     
-     
-     Shows what Query would have been processed without really sending to database (Debug).
-     
-     
-     
-     
-     -------------------------- EXAMPLE 4 --------------------------
-     
-     PS C:\>$Object | New-SQLiteTable -conn <SQLiteConnection> -Name <TableName>
-     
-     
-     Create Sqlite Table from Pipeline with Name: <TableName>
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>New-SQLiteTable -conn <SQLiteConnection> -InputObject <Object> -Name <TableName>
+     
+     
+     
+     Create Sqlite Table from InputObject with Name: <TableName>
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>New-SQLiteTable -conn <SQLiteConnection> -InputObject <Object> -Name <TableName> -Unique <Unique column>
+     
+     
+     
+     Create Sqlite Table from InputObject with Name: <TableName> with Column <Unique column> as Unique.
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\>New-SQLiteTable -conn <SQLiteConnection> -InputObject <Object> -Name <TableName> -WhatIf
+     
+     
+     
+     Shows what Query would have been processed without really sending to database (Debug).
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 4 --------------------------
+     
+     PS C:\>$Object | New-SQLiteTable -conn <SQLiteConnection> -Name <TableName>
+     
+     
+     
+     Create Sqlite Table from Pipeline with Name: <TableName>
+     
+     
+     
+     
+     
+     
+     
      
      
          

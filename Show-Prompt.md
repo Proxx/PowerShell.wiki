@@ -70,55 +70,60 @@
 
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>Show-Prompt "Continue?" -Boolean
-     
-     
-     Continue?
-     [N] No  [Y] Yes  [?] Help (default is "N"): ?
-     N - No
-     Y - Yes
-     
-     [N] No  [Y] Yes  [?] Help (default is "N"): Y
-     
-     True
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>"Continue?" | Show-Prompt -Default 1
-     
-     
-     Continue?
-     [N] No  [Y] Yes  [?] Help (default is "Y"): N
-     
-     No
-     
-     
-     
-     
-     -------------------------- EXAMPLE 3 --------------------------
-     
-     PS C:\>$Options = @{
-     
-     
-     One = "Option 1";
-         Two = "Option 2";
-         Three = "Option 3";
-         4 = "Option Four";
-     }
-     PS C:\> Show-Prompt -Options
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>Show-Prompt "Continue?" -Boolean
+     
+     
+     
+     Continue?
+     [N] No  [Y] Yes  [?] Help (default is "N"): ?
+     N - No
+     Y - Yes
+     
+     [N] No  [Y] Yes  [?] Help (default is "N"): Y
+     
+     True
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>"Continue?" | Show-Prompt -Default 1
+     
+     
+     
+     Continue?
+     [N] No  [Y] Yes  [?] Help (default is "Y"): N
+     
+     No
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 3 --------------------------
+     
+     PS C:\>$Options = @{
+     
+     
+     
+     One = "Option 1";
+         Two = "Option 2";
+         Three = "Option 3";
+         4 = "Option Four";
+     }
+     PS C:\> Show-Prompt -Options
+     
+     
+     
+     
+     
+     
+     
      
      
          

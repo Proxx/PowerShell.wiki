@@ -98,43 +98,46 @@
 
 ### .EXAMPLES      
      
-     
-     -------------------------- EXAMPLE 1 --------------------------
-     
-     PS C:\>| Invoke-SnmpWalk -IpAddress 192.168.1.100 -OID 1.3.6.1.2.1.1 | ft -AutoSize
-     
-     
-     Node         OID               Type        Value                                                                       
-                
-     ----         ---               ----        -----                                                                       
-                
-     192.168.1.100 1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
-     192.168.1.100 1.3.6.1.2.1.1.2.0 ObjectId    1.3.6.1.4.1.11.2.3.9.1                                                     
-                 
-     192.168.1.100 1.3.6.1.2.1.1.3.0 TimeTicks   9d 0h 11m 24s 730ms
-     
-     
-     
-     
-     -------------------------- EXAMPLE 2 --------------------------
-     
-     PS C:\>"192.168.1.100", "192.168.1.104", "192.168.1.94" | Invoke-SnmpWalk -OID 1.3.6.1.2.1.1.1 | ft -AutoSize
-     
-     
-     Node          OID               Type        Value                                                                      
-                 
-     ----          ---               ----        -----                                                                      
-                 
-     192.168.1.100 1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
-     192.168.1.104 1.3.6.1.2.1.1.1.0 OctetString SonicWALL NSA
-     192.168.1.94  1.3.6.1.2.1.1.1.0 OctetString Digi Connect
-     
-     
-     
-     
-     
-     
-     
+     
+     -------------------------- EXAMPLE 1 --------------------------
+     
+     PS C:\>| Invoke-SnmpWalk -IpAddress 192.168.1.100 -OID 1.3.6.1.2.1.1 | ft -AutoSize
+     
+     
+     
+     Node         OID               Type        Value                                                                       
+                
+     ----         ---               ----        -----                                                                       
+                
+     192.168.1.100 1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
+     192.168.1.100 1.3.6.1.2.1.1.2.0 ObjectId    1.3.6.1.4.1.11.2.3.9.1                                                     
+                 
+     192.168.1.100 1.3.6.1.2.1.1.3.0 TimeTicks   9d 0h 11m 24s 730ms
+     
+     
+     
+     
+     
+     -------------------------- EXAMPLE 2 --------------------------
+     
+     PS C:\>"192.168.1.100", "192.168.1.104", "192.168.1.94" | Invoke-SnmpWalk -OID 1.3.6.1.2.1.1.1 | ft -AutoSize
+     
+     
+     
+     Node          OID               Type        Value                                                                      
+                 
+     ----          ---               ----        -----                                                                      
+                 
+     192.168.1.100 1.3.6.1.2.1.1.1.0 OctetString HP ETHERNET
+     192.168.1.104 1.3.6.1.2.1.1.1.0 OctetString SonicWALL NSA
+     192.168.1.94  1.3.6.1.2.1.1.1.0 OctetString Digi Connect
+     
+     
+     
+     
+     
+     
+     
      
      
          
